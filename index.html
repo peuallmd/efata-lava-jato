@@ -1,70 +1,218 @@
 <!doctype html>
-<html lang="pt-br">
-
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Efatá Lava Jato | Barra do Pojuca, Camaçari-BA</title>
+  <meta name="description" content="Lava jato para carros e motos em Barra do Pojuca, Camaçari-BA. Veja os preços e agende pelo celular.">
+  <meta name="theme-color" content="#062C33">
 
-    <title>Almeida Detail</title>
-    <meta name="description" content="Serviços de estética automotiva e detalhamento de veículos.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Efatá Lava Jato">
+  <meta property="og:description" content="Lava jato em Barra do Pojuca. Veja os preços e agende pelo celular.">
+  <meta property="og:url" content="https://peuallmd.github.io/efata-lava-jato/">
+  <meta property="og:image" content="https://peuallmd.github.io/efata-lava-jato/img/compartilhar.jpg">
+  <meta name="twitter:card" content="summary_large_image">
 
-    <link rel="stylesheet" href="styles.css">
-    <link rel="icon" href="logo.png">
-    <script src="script.js" defer></script>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/icone-180.png">
+  <link rel="preload" href="fonts/anton.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="img/capa.webp" as="image">
+  <link rel="stylesheet" href="styles.css">
 
+  <script>
+    document.documentElement.classList.add('js');
+    // se o script principal não carregar, o texto aparece mesmo assim
+    setTimeout(function () {
+      var t = document.querySelector('.t-stagger');
+      if (t) t.classList.add('is-shown');
+    }, 1500);
+  </script>
+  <script src="config.js" defer></script>
+  <script src="script.js" defer></script>
+
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"AutoWash","name":"Efatá Lava Jato",
+   "address":{"@type":"PostalAddress","addressLocality":"Camaçari","addressRegion":"BA","addressCountry":"BR","streetAddress":"Barra do Pojuca"},
+   "sameAs":["https://www.instagram.com/almeidadetail/"]}
+  </script>
 </head>
 
 <body>
-    <header>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
-        <img class="titulo" src="imagens/nome.png" alt="AlmeidaDetailogo">
-
-
-        <p class="subtitulo">Serviços de estética automotiva e detalhamento de veículos.</p>
-    </header>
-
-    <div class="carrossel">
-
-        <img id="foto-carrosel" src="img/moto1.png" alt="Serviço Realizado">
-
-        <button class="anterior" onclick="fotoanterior()">‹</button>
-
-        <button class="proxima" onclick="proximafoto()">›</button>
-        <div class="indicadores"></div>
-    </div>
-
-    <div class="sobre">
-
-        <h2>Sobre a Almeida Detail</h2>
-
-        <p>
-
-            Na Almeida Detail, cuidamos do seu veículo com atenção,
-            dedicação e foco nos detalhes.
-        </p>
-
-        <p>
-            Trabalhamos com serviços de estética automotiva e
-            detalhamento, buscando deixar cada veículo mais limpo,
-            cuidado e valorizado.
-        </p>
-
-        <p>
-            Cada Serviço é realizado com cuidado para entregar
-            um resultado que faça a diferença.
-        </p>
-
-    </div>
-
-    <nav class="botao">
-
-        <a class="instagram" href="https://www.instagram.com/almeidadetail?stkn=MXB1dDh5bjl0MDJqMg==" target="_blank"
-            rel="noopener noreferrer">
-            CONHEÇA O NOSSO INSTAGRAM!
-        </a>
-
+  <header class="topo wrap">
+    <a class="marca" href="#inicio"><img src="img/logo.webp" width="520" height="280" alt="Efatá Lava Jato"></a>
+    <nav aria-label="Principal">
+      <a href="#precos">Preços</a>
+      <a href="#trabalhos">Trabalhos</a>
+      <a href="#contato">Contato</a>
+      <a class="botao botao--pequeno so-grande" href="#agendar">Agendar</a>
     </nav>
+  </header>
 
+  <main id="conteudo">
+
+    <section class="capa wrap" id="inicio">
+      <div class="capa-texto t-stagger">
+        <h1 class="t-stagger-line t-stagger-line--1">Lava jato em Barra do Pojuca</h1>
+        <p class="t-stagger-line t-stagger-line--2">Carro ou moto. Lavagem de carro pequeno a partir de <strong data-menor-preco>R$ 20</strong>.</p>
+        <div class="acoes so-grande t-stagger-line t-stagger-line--3">
+          <a class="botao" href="#agendar">Agendar lavagem</a>
+          <a class="botao botao--vazado" href="#precos">Ver preços</a>
+        </div>
+      </div>
+
+      <figure class="lavagem">
+        <img class="lavagem-foto" src="img/capa.webp" width="760" height="950" alt="Moto vermelha recém-lavada no Efatá Lava Jato" fetchpriority="high">
+        <img class="lavagem-poeira" src="img/poeira.webp" width="480" height="600" alt="">
+        <span class="lavagem-jato" aria-hidden="true"></span>
+      </figure>
+    </section>
+
+    <section class="precos" id="precos" aria-labelledby="t-precos">
+      <div class="wrap estreito">
+        <h2 id="t-precos">Preços</h2>
+        <ul class="tabela">
+          <li data-servico="simples">
+            <div><h3>Lavagem simples</h3><p>Externo ou interno</p></div>
+            <span class="valor">R$ 20</span>
+            <a class="botao botao--escuro botao--pequeno" href="#agendar">Agendar <span class="so-leitor">lavagem simples</span></a>
+          </li>
+          <li data-servico="tecnica">
+            <div><h3>Lavagem técnica</h3><p>Interior e exterior</p></div>
+            <span class="valor">R$ 40</span>
+            <a class="botao botao--escuro botao--pequeno" href="#agendar">Agendar <span class="so-leitor">lavagem técnica</span></a>
+          </li>
+          <li data-servico="detalhada">
+            <div><h3>Lavagem detalhada</h3><p>Interior, exterior, rodas e caixas de roda</p></div>
+            <span class="valor">R$ 70</span>
+            <a class="botao botao--escuro botao--pequeno" href="#agendar">Agendar <span class="so-leitor">lavagem detalhada</span></a>
+          </li>
+          <li data-servico="higienizacao">
+            <div><h3>Higienização</h3><p>Limpeza interna</p></div>
+            <span class="valor">R$ 70</span>
+            <a class="botao botao--escuro botao--pequeno" href="#agendar">Agendar <span class="so-leitor">higienização</span></a>
+          </li>
+        </ul>
+        <p class="nota">Valores para carro pequeno. O preço pode variar conforme o estado do carro. Para moto, consulte no agendamento.</p>
+      </div>
+    </section>
+
+    <section class="agendar" id="agendar" aria-labelledby="t-agendar">
+      <div class="wrap estreito">
+        <h2 id="t-agendar">Agende sua lavagem</h2>
+
+        <noscript><p>Para agendar, <a href="https://ig.me/m/almeidadetail">mande uma mensagem no Instagram</a>.</p></noscript>
+
+        <form class="form so-js" id="form" novalidate>
+          <fieldset>
+            <legend>O que vamos lavar?</legend>
+            <div class="t-tabs" role="tablist" aria-label="Tipo de veículo">
+              <span class="t-tabs-pill" aria-hidden="true"></span>
+              <button type="button" class="t-tab" role="tab" aria-selected="true" data-veiculo="carro">Carro</button>
+              <button type="button" class="t-tab" role="tab" aria-selected="false" data-veiculo="moto">Moto</button>
+            </div>
+          </fieldset>
+
+          <fieldset id="campo-servico">
+            <legend>Qual lavagem?</legend>
+            <div class="opcoes opcoes--lista" id="servicos"></div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Para quando?</legend>
+            <div class="opcoes">
+              <label><input type="radio" name="dia" value="hoje" checked><span>Hoje</span></label>
+              <label><input type="radio" name="dia" value="amanha"><span>Amanhã</span></label>
+              <label><input type="radio" name="dia" value="outro"><span>Outro dia</span></label>
+            </div>
+            <div class="outro-dia" id="outro-dia" hidden>
+              <label for="data">Escolha o dia</label>
+              <input type="date" id="data" name="data">
+            </div>
+            <p class="erro" id="erro-data" role="alert" hidden>Escolha um dia a partir de hoje.</p>
+          </fieldset>
+
+          <fieldset>
+            <legend>Em que turno?</legend>
+            <div class="opcoes">
+              <label><input type="radio" name="turno" value="de manhã" checked><span>Manhã</span></label>
+              <label><input type="radio" name="turno" value="à tarde"><span>Tarde</span></label>
+            </div>
+          </fieldset>
+
+          <label class="campo">Qual é a sua nave?
+            <input type="text" name="nave" maxlength="60" placeholder="Ex.: Onix prata, Fan 160" autocomplete="off">
+          </label>
+          <label class="campo">Seu nome
+            <input type="text" name="nome" maxlength="40" autocomplete="given-name">
+          </label>
+
+          <div class="resumo">
+            <p class="total"><span class="t-text-swap" id="total">R$ 20</span></p>
+            <p class="mensagem" id="mensagem"></p>
+          </div>
+
+          <a class="botao botao--grande" id="enviar" href="https://ig.me/m/almeidadetail" target="_blank" rel="noopener">Copiar e abrir o Direct</a>
+          <p class="ajuda" id="ajuda">A mensagem é copiada. No Instagram, é só colar e enviar.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="trabalhos wrap" id="trabalhos" aria-labelledby="t-trabalhos">
+      <h2 id="t-trabalhos">Motos que passaram por aqui</h2>
+      <ul class="fotos" id="fotos">
+        <li><button type="button" data-foto="img/vermelha-twister.webp"><img src="img/vermelha-twister-480.webp" width="480" height="640" loading="lazy" alt="Moto Honda Twister vermelha recém-lavada"></button></li>
+        <li><button type="button" data-foto="img/preta-cg.webp"><img src="img/preta-cg-480.webp" width="480" height="640" loading="lazy" alt="Moto Honda CG preta recém-lavada"></button></li>
+        <li><button type="button" data-foto="img/preta-trilha.webp"><img src="img/preta-trilha-480.webp" width="480" height="640" loading="lazy" alt="Moto preta de trilha recém-lavada"></button></li>
+        <li><button type="button" data-foto="img/duas-vermelhas.webp"><img src="img/duas-vermelhas-480.webp" width="480" height="640" loading="lazy" alt="Duas motos vermelhas recém-lavadas"></button></li>
+      </ul>
+      <div class="pontos" id="pontos"></div>
+    </section>
+
+    <section class="nome" aria-labelledby="t-nome">
+      <div class="wrap estreito">
+        <h2 id="t-nome">O nome mudou.<br>O capricho continua.</h2>
+        <p>A Almeida Detail agora é Efatá Lava Jato. Nome novo, cara nova e o mesmo cuidado com cada carro e cada moto.</p>
+      </div>
+    </section>
+
+    <section class="contato wrap estreito" id="contato" aria-labelledby="t-contato">
+      <h2 id="t-contato">Onde estamos</h2>
+      <p class="local" id="local">Barra do Pojuca, Camaçari-BA</p>
+      <p id="horario" hidden></p>
+      <p>Chame no direct para combinar o horário e pedir a localização.</p>
+      <div class="acoes">
+        <a class="botao" id="link-instagram" href="https://www.instagram.com/almeidadetail/" target="_blank" rel="noopener">Abrir o Instagram</a>
+        <a class="botao botao--vazado" id="link-whatsapp" target="_blank" rel="noopener" hidden>Chamar no WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape wrap">
+    <p>Efatá Lava Jato, antiga Almeida Detail. Barra do Pojuca, Bahia.</p>
+  </footer>
+
+  <a class="barra botao botao--grande" id="barra" href="#agendar">Agendar lavagem</a>
+
+  <dialog class="visor" id="visor" aria-label="Foto ampliada">
+    <div class="t-modal visor-caixa" id="visor-caixa">
+      <img id="visor-foto" alt="">
+      <div class="visor-controles">
+        <button type="button" class="botao botao--vazado" data-passo="-1">Anterior</button>
+        <button type="button" class="botao" data-fechar>Fechar</button>
+        <button type="button" class="botao botao--vazado" data-passo="1">Próxima</button>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="t-toast aviso" id="aviso" role="status" aria-live="polite">
+    <span class="t-success-check" data-state="out" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+    </span>
+    <span id="aviso-texto"></span>
+  </div>
 </body>
-
 </html>
