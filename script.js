@@ -18,10 +18,14 @@
   $('#link-instagram').href = 'https://www.instagram.com/' + insta + '/';
   if (cfg.endereco) $('#local').textContent = cfg.endereco;
   if (cfg.horario) { $('#horario').textContent = cfg.horario; $('#horario').hidden = false; }
+  var wl = $('#link-whatsapp');
   if (zap) {
-    var wl = $('#link-whatsapp');
     wl.href = 'https://wa.me/' + zap;
-    wl.hidden = false;
+    var n = zap.replace(/^55/, '');
+    $('#numero').textContent = '(' + n.slice(0, 2) + ') ' + n.slice(2, -4) + '-' + n.slice(-4);
+  } else {
+    wl.hidden = true;
+    $('#numero').parentNode.textContent = 'Chame no direct para combinar o horário e pedir a localização.';
   }
 
   /* ---------- preços: a tabela do HTML é a única fonte ---------- */
@@ -112,6 +116,8 @@
       $('#ajuda').textContent = 'O WhatsApp abre com a mensagem pronta. É só enviar.';
     } else {
       enviar.href = 'https://ig.me/m/' + insta;
+      enviar.textContent = 'Copiar e abrir o Direct';
+      $('#ajuda').textContent = 'A mensagem é copiada. No Instagram, é só colar e enviar.';
     }
   }
 
@@ -286,6 +292,68 @@
   visor.addEventListener('keydown', function (e) {
     if (e.key === 'ArrowRight') mostrar(indice + 1);
     if (e.key === 'ArrowLeft') mostrar(indice - 1);
+  });
+
+  /* antes e depois: arrastar, tocar ou usar as setas do teclado */
+  $$('.comparar').forEach(function (caixa) {
+    var faixa = $('input', caixa);
+    var inicio = null;
+    var arrastando = false;
+    function cortar(v) {
+      faixa.value = v;
+      caixa.style.setProperty('--corte', faixa.value + '%');
+    }
+    function peloDedo(e) {
+      var r = caixa.getBoundingClientRect();
+      cortar(Math.round((e.clientX - r.left) / r.width * 100));
+    }
+    faixa.addEventListener('input', function () { cortar(faixa.value); });
+    caixa.addEventListener('pointerdown', function (e) {
+      inicio = { x: e.clientX, y: e.clientY };
+      arrastando = false;
+    });
+    caixa.addEventListener('pointermove', function (e) {
+      if (!inicio) return;
+      var dx = Math.abs(e.clientX - inicio.x);
+      if (!arrastando && dx > 6 && dx > Math.abs(e.clientY - inicio.y)) {
+        arrastando = true;
+        caixa.setPointerCapture(e.pointerId);
+      }
+      if (arrastando) peloDedo(e);
+    });
+    caixa.addEventListener('pointerup', function (e) {
+      if (inicio && !arrastando) peloDedo(e); // um toque leva a linha até o dedo
+      inicio = null;
+    });
+    caixa.addEventListener('pointercancel', function () { inicio = null; });
+  });
+
+  /* vídeos: tocam sem som quando aparecem na tela; o botão pausa */
+  $$('.video').forEach(function (bloco) {
+    var video = $('video', bloco);
+    var botao = $('button', bloco);
+    var parado = calmo.matches;
+    var naTela = false;
+    function rotulo() { botao.textContent = video.paused ? 'Tocar vídeo' : 'Pausar vídeo'; }
+    function tocar() {
+      var p = video.play();
+      if (p) p.catch(rotulo);
+    }
+    video.removeAttribute('controls');
+    video.muted = true;
+    botao.hidden = false;
+    video.addEventListener('play', rotulo);
+    video.addEventListener('pause', rotulo);
+    botao.addEventListener('click', function () {
+      parado = !video.paused;
+      if (parado) video.pause(); else tocar();
+    });
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entradas) {
+        naTela = entradas[entradas.length - 1].isIntersecting;
+        if (naTela && !parado) tocar(); else if (!naTela) video.pause();
+      }, { threshold: 0.5 }).observe(video);
+    }
   });
 
   /* barra "Agendar" do celular some quando o formulário ou o contato aparecem */

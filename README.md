@@ -9,11 +9,16 @@ Publicado pelo GitHub Pages a partir da branch `main`.
 |---|---|
 | Instagram, WhatsApp, endereço, horário | `config.js` |
 | Preços e nomes das lavagens | a lista `tabela` no `index.html` (o formulário lê de lá) |
-| Fotos | pasta `img/` e a lista `fotos` no `index.html` |
+| Fotos da galeria | pasta `img/` e a lista `fotos` no `index.html` |
+| Antes e depois | os blocos `comparar` no `index.html` (duas fotos no mesmo enquadramento) |
+| Vídeos | pasta `video/` (MP4 sem som e a capa em JPG) |
 | Cores | o começo do `styles.css` |
 
-Ao preencher `whatsapp` no `config.js`, o agendamento passa a abrir o WhatsApp com a mensagem pronta.
-Sem número, a mensagem é copiada e o Direct do Instagram é aberto.
+O agendamento abre o WhatsApp do `config.js` com a mensagem pronta.
+Se o número ficar vazio, a mensagem é copiada e o Direct do Instagram é aberto.
+Se o número mudar, atualize também o que aparece no `index.html` para quem está sem JavaScript.
+
+As placas dos clientes foram cobertas nas fotos. Faça o mesmo antes de publicar fotos novas.
 
 ## Ver no computador
 

@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Efatá Lava Jato | Barra do Pojuca, Camaçari-BA</title>
-  <meta name="description" content="Lava jato para carros e motos em Barra do Pojuca, Camaçari-BA. Veja os preços e agende pelo celular.">
+  <meta name="description" content="Lava jato para carros e motos em Barra do Pojuca, Camaçari-BA. Veja os preços, o antes e depois e agende pelo WhatsApp.">
   <meta name="theme-color" content="#062C33">
 
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:title" content="Efatá Lava Jato">
-  <meta property="og:description" content="Lava jato em Barra do Pojuca. Veja os preços e agende pelo celular.">
+  <meta property="og:description" content="Lava jato em Barra do Pojuca. Veja os preços e agende pelo WhatsApp.">
   <meta property="og:url" content="https://peuallmd.github.io/efata-lava-jato/">
   <meta property="og:image" content="https://peuallmd.github.io/efata-lava-jato/img/compartilhar.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -33,7 +33,7 @@
   <script src="script.js" defer></script>
 
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"AutoWash","name":"Efatá Lava Jato",
+  {"@context":"https://schema.org","@type":"AutoWash","name":"Efatá Lava Jato","telephone":"+5571999509689",
    "address":{"@type":"PostalAddress","addressLocality":"Camaçari","addressRegion":"BA","addressCountry":"BR","streetAddress":"Barra do Pojuca"},
    "sameAs":["https://www.instagram.com/almeidadetail/"]}
   </script>
@@ -65,10 +65,35 @@
       </div>
 
       <figure class="lavagem">
-        <img class="lavagem-foto" src="img/capa.webp" width="760" height="950" alt="Moto vermelha recém-lavada no Efatá Lava Jato" fetchpriority="high">
+        <img class="lavagem-foto" src="img/capa.webp" width="720" height="900" alt="Carro preto brilhando depois de lavado no Efatá Lava Jato" fetchpriority="high">
         <img class="lavagem-poeira" src="img/poeira.webp" width="480" height="600" alt="">
         <span class="lavagem-jato" aria-hidden="true"></span>
       </figure>
+    </section>
+
+    <section class="antesdepois" id="antes-depois" aria-labelledby="t-antes">
+      <div class="wrap estreito">
+        <h2 id="t-antes">Antes e depois</h2>
+        <p class="so-js">Arraste a linha e veja a poeira ir embora.</p>
+        <div class="comparadores">
+          <div class="comparar">
+            <img src="img/depois-vermelho.webp" width="464" height="580" loading="lazy" alt="Depois: roda de um carro vermelho com o pneu preto e brilhando">
+            <img class="comparar-antes" src="img/antes-vermelho.webp" width="464" height="580" loading="lazy" alt="Antes: a mesma roda coberta de poeira">
+            <span class="comparar-linha" aria-hidden="true"></span>
+            <span class="selo selo--antes" aria-hidden="true">Antes</span>
+            <span class="selo selo--depois" aria-hidden="true">Depois</span>
+            <input class="so-js" type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois: roda do carro vermelho">
+          </div>
+          <div class="comparar">
+            <img src="img/depois-prata.webp" width="576" height="720" loading="lazy" alt="Depois: roda de um carro prata com o pneu preto e a calota limpa">
+            <img class="comparar-antes" src="img/antes-prata.webp" width="576" height="720" loading="lazy" alt="Antes: a mesma roda coberta de poeira">
+            <span class="comparar-linha" aria-hidden="true"></span>
+            <span class="selo selo--antes" aria-hidden="true">Antes</span>
+            <span class="selo selo--depois" aria-hidden="true">Depois</span>
+            <input class="so-js" type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois: roda do carro prata">
+          </div>
+        </div>
+      </div>
     </section>
 
     <section class="precos" id="precos" aria-labelledby="t-precos">
@@ -104,7 +129,7 @@
       <div class="wrap estreito">
         <h2 id="t-agendar">Agende sua lavagem</h2>
 
-        <noscript><p>Para agendar, <a href="https://ig.me/m/almeidadetail">mande uma mensagem no Instagram</a>.</p></noscript>
+        <noscript><p>Para agendar, <a href="https://wa.me/5571999509689">chame no WhatsApp (71) 99950-9689</a>.</p></noscript>
 
         <form class="form so-js" id="form" novalidate>
           <fieldset>
@@ -155,21 +180,41 @@
             <p class="mensagem" id="mensagem"></p>
           </div>
 
-          <a class="botao botao--grande" id="enviar" href="https://ig.me/m/almeidadetail" target="_blank" rel="noopener">Copiar e abrir o Direct</a>
-          <p class="ajuda" id="ajuda">A mensagem é copiada. No Instagram, é só colar e enviar.</p>
+          <a class="botao botao--grande" id="enviar" href="https://wa.me/5571999509689" target="_blank" rel="noopener">Enviar pelo WhatsApp</a>
+          <p class="ajuda" id="ajuda">O WhatsApp abre com a mensagem pronta. É só enviar.</p>
         </form>
       </div>
     </section>
 
     <section class="trabalhos wrap" id="trabalhos" aria-labelledby="t-trabalhos">
-      <h2 id="t-trabalhos">Motos que passaram por aqui</h2>
+      <h2 id="t-trabalhos">Carros e motos que passaram por aqui</h2>
       <ul class="fotos" id="fotos">
+        <li><button type="button" data-foto="img/fusion-branco.webp"><img src="img/fusion-branco-480.webp" width="480" height="640" loading="lazy" alt="Sedã branco lavado, em um dia de sol"></button></li>
+        <li><button type="button" data-foto="img/moto-espuma.webp"><img src="img/moto-espuma-480.webp" width="480" height="640" loading="lazy" alt="Moto vermelha coberta de espuma durante a lavagem"></button></li>
+        <li><button type="button" data-foto="img/kwid-laranja.webp"><img src="img/kwid-laranja-480.webp" width="480" height="640" loading="lazy" alt="Carro laranja lavado, fotografado à noite"></button></li>
         <li><button type="button" data-foto="img/vermelha-twister.webp"><img src="img/vermelha-twister-480.webp" width="480" height="640" loading="lazy" alt="Moto Honda Twister vermelha recém-lavada"></button></li>
-        <li><button type="button" data-foto="img/preta-cg.webp"><img src="img/preta-cg-480.webp" width="480" height="640" loading="lazy" alt="Moto Honda CG preta recém-lavada"></button></li>
-        <li><button type="button" data-foto="img/preta-trilha.webp"><img src="img/preta-trilha-480.webp" width="480" height="640" loading="lazy" alt="Moto preta de trilha recém-lavada"></button></li>
-        <li><button type="button" data-foto="img/duas-vermelhas.webp"><img src="img/duas-vermelhas-480.webp" width="480" height="640" loading="lazy" alt="Duas motos vermelhas recém-lavadas"></button></li>
+        <li><button type="button" data-foto="img/palio-espuma.webp"><img src="img/palio-espuma-480.webp" width="480" height="640" loading="lazy" alt="Carro prata coberto de espuma durante a lavagem"></button></li>
+        <li><button type="button" data-foto="img/moto-vermelha.webp"><img src="img/moto-vermelha-480.webp" width="480" height="640" loading="lazy" alt="Moto vermelha e preta recém-lavada"></button></li>
+        <li><button type="button" data-foto="img/interior.webp"><img src="img/interior-480.webp" width="480" height="640" loading="lazy" alt="Interior de um carro com o assoalho e o tapete limpos"></button></li>
+        <li><button type="button" data-foto="img/tornado.webp"><img src="img/tornado-480.webp" width="480" height="640" loading="lazy" alt="Moto preta de trilha recém-lavada"></button></li>
       </ul>
       <div class="pontos" id="pontos"></div>
+
+      <h3 class="videos-titulo">O brilho em vídeo</h3>
+      <div class="videos">
+        <div class="video">
+          <video muted loop playsinline controls preload="none" poster="video/carro.jpg" width="432" height="768" aria-label="Vídeo sem som: carro preto brilhando depois da lavagem">
+            <source src="video/carro.mp4" type="video/mp4">
+          </video>
+          <button type="button" class="botao botao--pequeno botao--escuro" hidden>Tocar vídeo</button>
+        </div>
+        <div class="video">
+          <video muted loop playsinline controls preload="none" poster="video/moto.jpg" width="432" height="768" aria-label="Vídeo sem som: moto preta de trilha limpa">
+            <source src="video/moto.mp4" type="video/mp4">
+          </video>
+          <button type="button" class="botao botao--pequeno botao--escuro" hidden>Tocar vídeo</button>
+        </div>
+      </div>
     </section>
 
     <section class="nome" aria-labelledby="t-nome">
@@ -183,10 +228,10 @@
       <h2 id="t-contato">Onde estamos</h2>
       <p class="local" id="local">Barra do Pojuca, Camaçari-BA</p>
       <p id="horario" hidden></p>
-      <p>Chame no direct para combinar o horário e pedir a localização.</p>
+      <p>Chame no WhatsApp <strong id="numero">(71) 99950-9689</strong> para combinar o horário e pedir a localização.</p>
       <div class="acoes">
-        <a class="botao" id="link-instagram" href="https://www.instagram.com/almeidadetail/" target="_blank" rel="noopener">Abrir o Instagram</a>
-        <a class="botao botao--vazado" id="link-whatsapp" target="_blank" rel="noopener" hidden>Chamar no WhatsApp</a>
+        <a class="botao" id="link-whatsapp" href="https://wa.me/5571999509689" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+        <a class="botao botao--vazado" id="link-instagram" href="https://www.instagram.com/almeidadetail/" target="_blank" rel="noopener">Abrir o Instagram</a>
       </div>
     </section>
   </main>
